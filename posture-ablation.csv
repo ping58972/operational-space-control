@@ -1,0 +1,4 @@
+controller,median_position_error_mm,maximum_position_error_mm,posture_change_at_12_s_rad,minimum_joint_limit_margin_rad
+Task control,32.437,91.47,2.435,-0.012
+Plus bias compensation,0.614,44.13,2.084,-0.014
+Plus posture control,0.614,0.62,0.006,0.041

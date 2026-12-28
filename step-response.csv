@@ -1,0 +1,6 @@
+damping_ratio,overshoot_x_percent,overshoot_y_percent,overshoot_z_percent,settling_time_x_s,settling_time_y_s,settling_time_z_s
+0.2,56.4,56.1,56.2,1.002,1.002,1.002
+0.5,17.6,17.5,17.5,0.406,0.406,0.406
+0.7,5.1,5,5,0.296,0.296,0.296
+1.0,0,0,0,0.286,0.286,0.286
+2.0,0,0,0,0.738,0.738,0.738

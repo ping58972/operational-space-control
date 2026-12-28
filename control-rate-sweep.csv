@@ -1,0 +1,7 @@
+position_gain,natural_frequency_hz,error_mm_500hz,error_mm_100hz,error_mm_50hz,error_mm_25hz
+100,1.6,0.591,0.667,0.768,0.942
+400,3.2,0.614,0.634,0.656,0.688
+1600,6.4,0.624,0.628,0.633,unstable
+6400,12.7,0.627,0.628,21.532,unstable
+25600,25.5,0.628,4.218,unstable,unstable
+102400,50.9,0.628,unstable,unstable,unstable
