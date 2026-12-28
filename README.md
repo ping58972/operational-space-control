@@ -4,6 +4,28 @@ I implemented torque-level control for the end effector of a simulated seven-joi
 
 [![The simulated arm tracks a circular path with null-space posture control](media/preview.gif)](media/null-space-posture-control.mp4)
 
+## Run the standalone demo
+
+The runnable demo includes an original seven-axis [MuJoCo model](assets/portfolio_arm.xml) and [analytic arm geometry](arm.py). It lets you run torque control with several compensation terms enabled or disabled. The benchmark farther down reports the earlier Forte runs.
+
+From the repository root, create and activate a Python virtual environment, then install the dependencies.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+```bash
+python control.py --task circle
+python control.py --task circle --frequency 1.5 \
+  --controllers full task-only no-velocity-bias no-feedforward no-gravity \
+  --output runs/fast-tracking
+python control.py --task hold --output runs/hold
+```
+
+The [control CLI](control.py) writes the reference and achieved tool poses, tracking errors, torque saturation, and joint-limit margin to a CSV. It also plots tracking error and the tool path. Use `--gain` and `--control-every` to test gain and update rate. MuJoCo advances the model at 2 ms per physics step.
+
 ## What I built
 
 - Used inverse kinematics and joint-space proportional–derivative (PD) control as a baseline. Measured the steady-state position error with and without gravity compensation.

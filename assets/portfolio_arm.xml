@@ -1,0 +1,40 @@
+<mujoco model="portfolio seven-axis arm">
+  <compiler angle="radian" />
+  <option timestep="0.002" integrator="Euler" gravity="0 0 -9.81" />
+  <default>
+    <joint type="hinge" damping="0.12" armature="0.025" limited="true" />
+    <geom type="capsule" density="720" contype="0" conaffinity="0" />
+    <site size="0.015" rgba="0 0.7 0.6 1" />
+  </default>
+  <worldbody>
+    <body name="a" pos="0 0 0.62">
+      <joint name="j1" axis="0 0 1" range="-2.9 2.9" />
+      <geom size="0.055" fromto="0 0 0 0 0 0.13" />
+      <body name="b" pos="0 0 0.13">
+        <joint name="j2" axis="0 1 0" range="-2.4 2.4" />
+        <geom size="0.043" fromto="0 0 0 0.29 0 0" />
+        <body name="c" pos="0.29 0 0">
+          <joint name="j3" axis="1 0 0" range="-2.9 2.9" />
+          <geom size="0.040" fromto="0 0 0 0.10 0 0" />
+          <body name="d" pos="0.10 0 0">
+            <joint name="j4" axis="0 1 0" range="-2.55 2.55" />
+            <geom size="0.036" fromto="0 0 0 0.23 0 0" />
+            <body name="e" pos="0.23 0 0">
+              <joint name="j5" axis="1 0 0" range="-2.9 2.9" />
+              <geom size="0.031" fromto="0 0 0 0.09 0 0" />
+              <body name="f" pos="0.09 0 0">
+                <joint name="j6" axis="0 1 0" range="-2.35 2.35" />
+                <geom size="0.026" fromto="0 0 0 0.14 0 0" />
+                <body name="g" pos="0.14 0 0">
+                  <joint name="j7" axis="0 0 1" range="-2.9 2.9" />
+                  <geom size="0.022" fromto="0 0 0 0.085 0 0" />
+                  <site name="tool" pos="0.085 0 0" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>
